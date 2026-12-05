@@ -176,3 +176,19 @@ p{margin:0}
 .hero-new .platforms .pf-hs{border-radius:12px}
 .hero-new .platforms .pf-cz{border-radius:4px}
 @media (max-width:600px){.platforms{top:14px;inset-inline-end:14px;gap:8px}.hero-new .platforms img{height:34px}}
+
+/* Menu board (from Loreva menu PDF) */
+.menu-board{background:radial-gradient(ellipse at 80% 0%,var(--plum-mid) 0%,var(--plum) 55%,#1A0B2C 100%);color:#fff}
+.menu-board .eyebrow{color:var(--blush)}
+.menu-board .h2{color:#fff}
+.menu-board-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}
+.menu-board-head p{color:var(--on-dark);max-width:520px;margin-top:8px}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
+.menu-item{background:rgba(255,255,255,.06);border:1px solid rgba(241,214,237,.14);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.menu-item img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.menu-item-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:4px;flex:1}
+.menu-item h3{font-size:23px;color:#fff}
+.menu-en{font-size:14px;color:#E7B98A;letter-spacing:.02em;direction:ltr;text-align:right}
+.menu-item p{font-size:15px;line-height:1.8;color:var(--on-dark);margin-top:6px;flex:1}
+.menu-order{margin-top:10px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--blush);color:var(--plum);font-weight:600;font-size:15px}
+.menu-order:hover{background:#fff;color:var(--plum)}

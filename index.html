@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=20261205">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Bakery","name":"لوريفا LOREVA","alternateName":"Loreva","description":"علامة سعودية متخصصة في تطوير وتصنيع الحلويات والكيك الفاخرة","telephone":"+966532660059","email":"info@maqaam.sa","address":{"@type":"PostalAddress","addressLocality":"جدة","addressCountry":"SA"},"url":"https://loreva.sa/","image":"https://loreva.sa/assets/img/hero.jpg","parentOrganization":{"@type":"Organization","name":"شركة مقام الثقة"}}
 </script>
@@ -31,7 +31,7 @@
     <a class="brand" href="#top" aria-label="لوريفا — الرئيسية"><img src="assets/logo-light.svg" alt="لوريفا LOREVA" width="76" height="44"></a>
     <nav class="nav" id="site-nav" aria-label="القائمة الرئيسية">
       <a href="#about">من نحن</a>
-      <a href="#menu">منتجاتنا</a>
+      <a href="#our-menu">منتجاتنا</a>
       <a href="#supply">التوريد والشراكات</a>
       <a href="#contact">تواصل معنا</a>
     </nav>
@@ -54,7 +54,7 @@
       <h1>لأن التفاصيل<br>تصنع الفرق</h1>
       <p>حلويات وكيك فاخرة بجودة تليق بمناسباتكم وتجارب عملائكم. نصنعها في المملكة بمكونات مختارة بعناية وحرفية عالية في كل قطعة.</p>
       <div class="hero-actions">
-        <a class="btn btn-light" href="#menu">استعرض المنتجات</a>
+        <a class="btn btn-light" href="#our-menu">استعرض المنتجات</a>
         <a class="btn btn-ghost" href="#supply">حلول التوريد للأعمال</a>
       </div>
     </div>
@@ -118,135 +118,65 @@
   </div>
 </section>
 
-<section class="section menu" id="menu">
+<section class="section menu-board" id="our-menu" aria-labelledby="menu-board-title">
   <div class="container">
-    <div class="menu-head">
+    <div class="menu-board-head">
       <div>
         <div class="eyebrow">منتجاتنا</div>
-        <h2 class="h2">تشكيلة لوريفا</h2>
+        <h2 class="h2" id="menu-board-title">منيو لوريفا</h2>
+        <p>متخصصون في تطوير وتصنيع الحلويات، ونلتزم بالجودة والابتكار في كل قطعة.</p>
       </div>
-      <p>١٧ صنفًا من الكيك والتشيز كيك والشوكولاتة، صُنعت بحرفية عالية ومكونات مختارة بعناية لتناسب جميع المناسبات.</p>
+      <a class="btn btn-light" href="assets/loreva-menu.pdf" target="_blank" rel="noopener" download>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+        تحميل المنيو PDF
+      </a>
     </div>
-
-    <div class="filters" role="group" aria-label="تصفية المنتجات">
-      <button class="filter" type="button" data-filter="all" aria-pressed="true">الكل <span class="count">(17)</span></button>
-      <button class="filter" type="button" data-filter="cake" aria-pressed="false">كيك <span class="count">(8)</span></button>
-      <button class="filter" type="button" data-filter="cheesecake" aria-pressed="false">تشيز كيك <span class="count">(4)</span></button>
-      <button class="filter" type="button" data-filter="chocolate" aria-pressed="false">شوكولاتة <span class="count">(5)</span></button>
-    </div>
-
-    <div class="products" id="products" aria-live="polite">
-      <article class="product" data-cat="cheesecake">
-        <img src="assets/img/madrid.jpg" alt="تشيز كيك مدريد" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">تشيز كيك</div><h3>تشيز كيك مدريد</h3>
-        <p>تشيز كيك مخبوز بقوام كريمي غني، بسطح كراميلي محمّر ولمسة فانيلا.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
+    <div class="menu-grid">
+      <article class="menu-item">
+        <img src="assets/img/menu-madrid.jpg" alt="تشيز كيك مدريد" width="800" height="600" loading="lazy">
+        <div class="menu-item-body">
+          <h3>تشيز كيك مدريد</h3>
+          <div class="menu-en">Madrid Cheesecake</div>
+          <p>تشيز كيك مخبوز بقوام كريمي غني، بسطح كراميلي محمّر ولمسة فانيلا.</p>
+          <a class="menu-order" href="https://wa.me/966532660059?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%84%D9%88%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%B4%D9%8A%D8%B2%20%D9%83%D9%8A%D9%83%20%D9%85%D8%AF%D8%B1%D9%8A%D8%AF" target="_blank" rel="noopener">اطلب الآن</a>
+        </div>
       </article>
-      <article class="product" data-cat="chocolate">
-        <img src="assets/img/crunchy-chocolate.jpg" alt="كرانشي شوكليت" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">شوكولاتة</div><h3>كرانشي شوكليت</h3>
-        <p>طبقات كيك الشوكولاتة، كريمة شوكولاتة، قطع كرانشي مقرمشة، وصوص شوكولاتة.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
+      <article class="menu-item">
+        <img src="assets/img/menu-bento.jpg" alt="بنتو كيك" width="800" height="600" loading="lazy">
+        <div class="menu-item-body">
+          <h3>بنتو كيك</h3>
+          <div class="menu-en">Bento Cake</div>
+          <p>كيك شوكولاتة غني، مغطى بثلاث صوصات مميزة من الشوكولاتة والشوكولاتة البيضاء واللوتس. تجربة غنية ومتوازنة بطعم لا يقاوم.</p>
+          <a class="menu-order" href="https://wa.me/966532660059?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%84%D9%88%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%86%D8%AA%D9%88%20%D9%83%D9%8A%D9%83" target="_blank" rel="noopener">اطلب الآن</a>
+        </div>
       </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/brazil.jpg" alt="كيكة البرازيل" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>كيكة البرازيل</h3>
-        <p>كيك فانيلا إسفنجي، كريمة جوز الهند، حليب محلّى، وطبقة غنية من جوز الهند المبشور.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
+      <article class="menu-item">
+        <img src="assets/img/menu-crumble-dolce.jpg" alt="كرامبل دولشي" width="800" height="600" loading="lazy">
+        <div class="menu-item-body">
+          <h3>كرامبل دولشي</h3>
+          <div class="menu-en">Crumble Dolce</div>
+          <p>كيك شوكولاتة غني بطبقات من الكريمة الناعمة وصوص الدولشي، مغطى بطبقة كرامبل شوكولاتة مقرمشة، ليقدم مزيجًا متوازنًا من النكهات والقوام.</p>
+          <a class="menu-order" href="https://wa.me/966532660059?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%84%D9%88%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%3A%20%D9%83%D8%B1%D8%A7%D9%85%D8%A8%D9%84%20%D8%AF%D9%88%D9%84%D8%B4%D9%8A" target="_blank" rel="noopener">اطلب الآن</a>
+        </div>
       </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/dolce.jpg" alt="دولتشي كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>دولتشي كيك</h3>
-        <p>كيك فانيلا، كريمة دولتشي دي ليتشي، صوص دولتشي دي ليتشي، وكريمة مخفوقة.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
+      <article class="menu-item">
+        <img src="assets/img/menu-signature-caramel.jpg" alt="سيغنتشر كراميل" width="800" height="600" loading="lazy">
+        <div class="menu-item-body">
+          <h3>سيغنتشر كراميل</h3>
+          <div class="menu-en">Signature Caramel</div>
+          <p>كيكة الجزر الغنية بطبقات من الكريمة الناعمة وصوص الكراميل، مع حبوب البيكان التي تضيف قرمشة ونكهة غنية، ومغطاة بطبقة كرامبل لذيذة.</p>
+          <a class="menu-order" href="https://wa.me/966532660059?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%84%D9%88%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%8A%D8%BA%D9%86%D8%AA%D8%B4%D8%B1%20%D9%83%D8%B1%D8%A7%D9%85%D9%8A%D9%84" target="_blank" rel="noopener">اطلب الآن</a>
+        </div>
       </article>
-      <article class="product" data-cat="cheesecake">
-        <img src="assets/img/pecan-cheesecake.jpg" alt="تشيز كيك البيكان" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">تشيز كيك</div><h3>تشيز كيك البيكان</h3>
-        <p>قاعدة بسكويت، تشيز كيك كريمي، جوز بيكان محمص، صوص بيكان، وطبقة بيكان مقرمشة.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
+      <article class="menu-item">
+        <img src="assets/img/menu-cloud.jpg" alt="كلاودي كيك" width="800" height="600" loading="lazy">
+        <div class="menu-item-body">
+          <h3>كلاودي كيك</h3>
+          <div class="menu-en">Cloud Cake</div>
+          <p>كيكة شوكولاتة طرية مع كريمة الحليب الهشة، مغطاة بطبقة غنية من كريمة الحليب الناعمة.</p>
+          <a class="menu-order" href="https://wa.me/966532660059?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%84%D9%88%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%3A%20%D9%83%D9%84%D8%A7%D9%88%D8%AF%D9%8A%20%D9%83%D9%8A%D9%83" target="_blank" rel="noopener">اطلب الآن</a>
+        </div>
       </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/date-cake.jpg" alt="كيكة التمر" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>كيكة التمر</h3>
-        <p>كيك تمر طري، كريمة، صوص التمر، وجوز البيكان.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="cheesecake">
-        <img src="assets/img/cheesecake.jpg" alt="تشيز كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">تشيز كيك</div><h3>تشيز كيك</h3>
-        <p>قاعدة بسكويت، تشيز كيك كريمي، ولمسة فانيلا.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/carrot-cake.jpg" alt="كاروت كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>كاروت كيك</h3>
-        <p>كيك الجزر، عين الجمل، كريمة الجبن، ولمسة من القرفة.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/mango-cake.jpg" alt="مانجو كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>مانجو كيك</h3>
-        <p>كيك إسفنجي، كريمة مانجو، جبنة كريمية، بوريه مانجو، وقطع مانجو.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/cinnamon-cake.jpg" alt="سينامون كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>سينامون كيك</h3>
-        <p>كيك بالقرفة، كريمة الجبن، سكر بني، وصوص القرفة.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="cheesecake">
-        <img src="assets/img/san-sebastian.jpg" alt="سان سباستيان" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">تشيز كيك</div><h3>سان سباستيان</h3>
-        <p>تشيز كيك إسباني مخبوز، جبنة كريمية، وكريمة غنية بسطح كراميلي محمّر.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/pecan-cake.jpg" alt="كيكة البيكان" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>كيكة البيكان</h3>
-        <p>كيك فانيلا، جوز البيكان، كريمة، وصوص البيكان.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="chocolate">
-        <img src="assets/img/london-cake.jpg" alt="كيكة لندن" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">شوكولاتة</div><h3>كيكة لندن</h3>
-        <p>كيك شوكولاتة، كريمة شوكولاتة، وصوص شوكولاتة.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="chocolate">
-        <img src="assets/img/matilda-cake.jpg" alt="ماتيلدا كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">شوكولاتة</div><h3>ماتيلدا كيك</h3>
-        <p>كيكة شوكولاتة إسفنجية غنية ورطبة، محشوة ومغطاة بجاناش الشوكولاتة الفاخر، مع رقائق الشوكولاتة.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="chocolate">
-        <img src="assets/img/rafa-cake.jpg" alt="رافا كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">شوكولاتة</div><h3>رافا كيك</h3>
-        <p>كيكة شوكولاتة إسفنجية رطبة، تعلوها كريمة جوز الهند الناعمة وجوز الهند المبشور، مزينة بحبة رافاييلو.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="cake">
-        <img src="assets/img/red-signature.jpg" alt="ريد سيجنتشر" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">كيك</div><h3>ريد سيجنتشر</h3>
-        <p>كيكة ريد فيلفت هشة ورطبة، تتخللها طبقات كريمة الجبن، مغطاة بفتات الريد فيلفت.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-      <article class="product" data-cat="chocolate">
-        <img src="assets/img/white-flake.jpg" alt="وايت فليك كيك" width="900" height="506" loading="lazy">
-        <div class="product-body"><div class="product-tag">شوكولاتة</div><h3>وايت فليك كيك</h3>
-        <p>كيكة شوكولاتة إسفنجية رطبة، تعلوها كريمة ناعمة وغنية، مزينة بقطع شوكولاتة فليك.</p>
-        <a class="product-link" href="https://wa.me/966532660059" target="_blank" rel="noopener">اطلب الآن <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
-      </article>
-    </div>
-
-    <h3 class="categories-title">فئات المنتجات</h3>
-    <div class="categories">
-      <div class="category"><h4>الكيك والحلويات</h4><p>أصناف متنوعة مناسبة للتقديم والتوريد.</p></div>
-      <div class="category"><h4>أصناف الشوكولاتة</h4><p>منتجات بطابع مميز وتقديم أنيق.</p></div>
-      <div class="category"><h4>الحلويات الفردية</h4><p>أصناف مناسبة للبيع الفردي والعرض.</p></div>
-      <div class="category"><h4>البوكسات والتقديمات</h4><p>خيارات مناسبة للهدايا والمناسبات.</p></div>
-      <div class="category"><h4>منتجات مخصصة للتوريد</h4><p>مرونة في اختيار وتجهيز الأصناف.</p></div>
     </div>
   </div>
 </section>
@@ -333,6 +263,6 @@
   <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
 </a>
 
-<script src="assets/main.js" defer></script>
+<script src="assets/main.js?v=20261107" defer></script>
 </body>
 </html>
